@@ -1,0 +1,112 @@
+[
+  {"id":1,"name":"JNTUH University College","branch":"CSE","fee":50000,"closingRank":5000,"rating":4.8,"location":"Kukatpally"},
+  {"id":2,"name":"CBIT","branch":"CSE","fee":140000,"closingRank":10000,"rating":4.7,"location":"Gandipet"},
+  {"id":3,"name":"VNR VJIET","branch":"CSE","fee":135000,"closingRank":12000,"rating":4.6,"location":"Bachupally"},
+  {"id":4,"name":"MGIT","branch":"CSE","fee":130000,"closingRank":18000,"rating":4.5,"location":"Gandipet"},
+  {"id":5,"name":"CVR College of Engineering","branch":"CSE","fee":125000,"closingRank":22000,"rating":4.4,"location":"Ibrahimpatnam"},
+  {"id":6,"name":"GRIET","branch":"CSE","fee":130000,"closingRank":25000,"rating":4.6,"location":"Nizampet"},
+  {"id":7,"name":"Vasavi College of Engineering","branch":"CSE","fee":140000,"closingRank":28000,"rating":4.5,"location":"Ibrahimbagh"},
+  {"id":8,"name":"SNIST","branch":"CSE","fee":120000,"closingRank":32000,"rating":4.3,"location":"Ghatkesar"},
+  {"id":9,"name":"Anurag University","branch":"CSE","fee":120000,"closingRank":35000,"rating":4.2,"location":"Ghatkesar"},
+  {"id":10,"name":"CMR College of Engineering","branch":"CSE","fee":110000,"closingRank":40000,"rating":4.1,"location":"Medchal"},
+  {"id":11,"name":"Malla Reddy Engineering College","branch":"AIML","fee":100000,"closingRank":45000,"rating":4.0,"location":"Maisammaguda"},
+  {"id":12,"name":"Malla Reddy College of Engineering","branch":"CSE","fee":95000,"closingRank":50000,"rating":4.0,"location":"Dhulapally"},
+  {"id":13,"name":"Sreyas Institute of Engineering","branch":"CSE","fee":105000,"closingRank":55000,"rating":3.9,"location":"Nagole"},
+  {"id":14,"name":"JB Institute of Engineering","branch":"MEC","fee":95000,"closingRank":60000,"rating":3.8,"location":"Moinabad"},
+  {"id":15,"name":"Sridevi Women's Engineering College","branch":"CSE","fee":90000,"closingRank":65000,"rating":3.9,"location":"Ghatkesar"},
+  {"id":16,"name":"Sri Indu College of Engineering","branch":"CSE","fee":90000,"closingRank":70000,"rating":3.8,"location":"Ibrahimpatnam"},
+  {"id":17,"name":"St. Peters Engineering College","branch":"CSIT","fee":85000,"closingRank":75000,"rating":3.7,"location":"Kompally"},
+  {"id":18,"name":"Narsimha Reddy Engineering College","branch":"AIDS","fee":80000,"closingRank":85000,"rating":3.6,"location":"Maisammaguda"},
+  {"id":19,"name":"Sumathi Reddy Institute of Technology","branch":"CSE","fee":75000,"closingRank":95000,"rating":3.5,"location":"Warangal"},
+  {"id":20,"name":"Vignan Institute of Technology","branch":"CSE","fee":70000,"closingRank":100000,"rating":3.7,"location":"Deshmukhi"},
+  {
+  "id": 21,
+  "name": "Aurora Technological Institute",
+  "branch": "ECE",
+  "fee": 70000,
+  "closingRank": 110000,
+  "rating": 3.6,
+  "location": "Gatkesar"
+},
+{
+  "id": 22,
+  "name": "Hyderabad Institute Of Technology",
+  "branch": "CIVIL",
+  "fee": 65000,
+  "closingRank": 120000,
+  "rating": 3.5,
+  "location": "Dundigal"
+},
+{
+  "id": 23,
+  "name": "Global Institute Of Technology",
+  "branch": "CSM",
+  "fee": 60000,
+  "closingRank": 140000,
+  "rating": 3.4,
+  "location": "Dundigal"
+},
+{
+  "id": 24,
+  "name": "Ellenki",
+  "branch": "CSD",
+  "fee": 55000,
+  "closingRank": 160000,
+  "rating": 3.3,
+  "location": "Patencheruvu"
+},
+{
+  "id": 25,
+  "name": "Vardhaman College Of Engineering",
+  "branch": "EEE",
+  "fee": 50000,
+  "closingRank": 195000,
+  "rating": 3.2,
+  "location": "Khammam"
+},
+{
+  "id": 26,
+  "name": "BVRIT",
+  "branch": "CIVIL",
+  "fee": 70000,
+  "closingRank": 18000,
+  "rating": 3.6,
+  "location": "Nizampet"
+},
+{
+  "id": 27,
+  "name": "VBIT",
+  "branch": "DSAI",
+  "fee": 65000,
+  "closingRank": 195000,
+  "rating": 3.5,
+  "location": "Warangal"
+},
+{
+  "id": 28,
+  "name": "Srinidhi Institute Of Science And Technology",
+  "branch": "MEC",
+  "fee": 60000,
+  "closingRank": 140000,
+  "rating": 3.4,
+  "location": "Karimnagar"
+},
+{
+  "id": 29,
+  "name": "Icfai",
+  "branch": "MEC",
+  "fee": 55000,
+  "closingRank": 170000,
+  "rating": 3.3,
+  "location": "Sangareddy"
+},
+{
+  "id": 30,
+  "name": "G Narayanama Institute Of Technology",
+  "branch": "CSE",
+  "fee": 50000,
+  "closingRank": 1512,
+  "rating": 4.9,
+  "location": "Sheikepet"
+}
+]
